@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+
+# Local credentials and generated login artifacts
+.env
+.env.*
+!.env.example
+examples/credentials.json
+examples/cookies.json
+tests/credentials.json
+tests/secret.test.txt
+qr.png
+
+# Local Claude/runtime config
+.claude/settings.local.json
+.omc/
